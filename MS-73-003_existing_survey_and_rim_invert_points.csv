@@ -1,0 +1,11 @@
+record_id,project_id,structure_id,station,measurement_type,source_value,unit,comparison_record_id,note
+SV-001,MS-73,CB-1,0+012,rim_elevation,103.815,m,RI-001,rim survey after excavation
+SV-002,MS-73,MH-1,0+067,existing_rim,104.12,m,RI-002,matches plan existing rim
+SV-003,MS-73,MH-2,0+113,existing_rim,103.97,m,RI-003,matches plan existing rim
+SV-004,MS-73,CB-3,0+165,rim_elevation,103.86,m,RI-004,existing inlet rim before reconstruction
+SV-005,MS-73,CB-3,0+165,proposed_rim_check,103.865,m,RI-004,field shot conflicts with plan rim 103.920
+SV-006,MS-73,OCS-1,0+190,outlet_invert,100.42,m,OC-PLAN-001,field outlet invert after coring
+SV-006-DUP,MS-73,OCS-1,0+190,outlet_invert,100.42,m,SV-006,duplicate survey export
+SV-007,MS-73,P-002,0+113,downstream_invert,100.54,m,PN-002,field survey of pipe invert at MH-2
+SV-008,MS-73,P-003,0+165,downstream_invert,100.21,m,PN-003,field survey at CB-3
+SV-009,MS-73,BASIN,0+220,basin_control_point,,m,,control point elevation not recorded

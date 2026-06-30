@@ -1,0 +1,9 @@
+record_id,project_id,structure_id,station,record_type,stage_elevation_m,storage_volume_m3,component,source_value,unit,comparison_record_id,note
+BAS-001,MS-73,BASIN-1,0+220,stage_storage,100.5,0,,,m3,,stage storage table
+BAS-002,MS-73,BASIN-1,0+220,stage_storage,101.0,240,,,m3,,stage storage table
+BAS-003,MS-73,BASIN-1,0+220,stage_storage,101.5,620,,,m3,,stage storage table
+BAS-004,MS-73,BASIN-1,0+220,stage_storage,102.0,875,,,m3,PI-004,stage storage exceeds brief target 860 m3
+BAS-004-DUP,MS-73,BASIN-1,0+220,stage_storage,102.0,875,,,m3,BAS-004,duplicate storage row
+OC-FIELD-001,MS-73,OCS-1,0+190,outlet_control,,,outlet_pipe_invert,100.42,m,OC-PLAN-001,field outlet invert
+OC-FIELD-002,MS-73,OCS-1,0+190,outlet_control,,,orifice_centerline,100.86,m,OC-PLAN-002,orifice elevation field check
+OC-FIELD-003,MS-73,OCS-1,0+190,outlet_control,,,weir_crest,,m,OC-PLAN-003,weir crest field elevation missing

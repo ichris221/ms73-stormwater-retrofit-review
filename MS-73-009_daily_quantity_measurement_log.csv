@@ -1,0 +1,14 @@
+record_id,project_id,record_date,structure_id,segment_id,station_start,station_end,pay_item,measurement_type,length_m,width_m,depth_m,source_value,unit,calculated_value,comparison_record_id,note
+DQ-001,MS-73,2026-05-12,CB-1 to MH-1,P-001,0+012,0+067,TRENCH,trench_excavation,55.2,1.25,1.45,,m3,100.05,INST-001,length x width x depth
+DQ-002,MS-73,2026-05-13,MH-1 to MH-2,P-002,0+067,0+113,TRENCH,trench_excavation,46.0,1.25,1.5,,m3,86.25,INST-002,length x width x depth
+DQ-003,MS-73,2026-05-14,MH-2 to CB-3,P-003,0+113,0+165,TRENCH,trench_excavation,52.0,,1.4,,m3,,INST-003,trench_width_m blank
+DQ-004,MS-73,2026-05-15,CB-3 to OCS-1,P-004,0+165,0+190,TRENCH,trench_excavation,25.0,1.2,1.3,,m3,39.0,INST-004,length x width x depth
+BF-001,MS-73,2026-05-12,CB-1 to MH-1,P-001,0+012,0+067,TRENCH-BACKFILL,compacted_backfill,55.2,1.25,1.1,,m3,75.9,MT-001,backfill length x width x depth
+BF-002,MS-73,2026-05-13,MH-1 to MH-2,P-002,0+067,0+113,TRENCH-BACKFILL,compacted_backfill,46.0,1.25,1.12,,m3,64.4,MT-002,backfill length x width x depth
+BF-003,MS-73,2026-05-14,MH-2 to CB-3,P-003,0+113,0+165,TRENCH-BACKFILL,compacted_backfill,52.0,1.25,1.08,,m3,70.2,MT-006,backfill length x width x depth
+BF-004,MS-73,2026-05-15,CB-3 to OCS-1,P-004,0+165,0+190,TRENCH-BACKFILL,compacted_backfill,25.0,1.2,1.05,,m3,31.5,INST-004,backfill length x width x depth
+PV-001,MS-73,2026-05-18,PV-1,,0+020,0+055,PAVE-RESTORE,asphalt_restoration,35.0,3.2,,,m2,112.0,PI-006,length x width
+PV-002,MS-73,2026-05-19,PV-2,,0+090,0+152,PAVE-RESTORE,asphalt_restoration,62.0,3.2,,,m2,198.4,PI-006,length x width
+PV-002-DUP,MS-73,2026-05-19,PV-2,,0+090,0+152,PAVE-RESTORE,asphalt_restoration,62.0,3.2,,,m2,198.4,PV-002,duplicate daily quantity row
+INQ-001,MS-73,2026-05-12,CB-1,,0+012,0+012,INLET-RECON,inlet_reconstruction_count,,,,1,ea,1,MI-004,daily count
+INQ-002,MS-73,2026-05-14,CB-3,,0+165,0+165,INLET-RECON,inlet_reconstruction_count,,,,2,ea,2,INLET-002,field count includes two components

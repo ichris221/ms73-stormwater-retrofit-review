@@ -1,0 +1,8 @@
+record_id,project_id,structure_id,station,test_type,test_report_id,source_value,unit,requirement,requirement_ref,related_record_id,note
+MT-001,MS-73,P-001,0+030,trench_backfill_compaction,FD-73-001,96.2,%,>=95.0 percent,TL-007,BF-001,passes trench backfill minimum
+MT-002,MS-73,P-002,0+094,trench_backfill_compaction,FD-73-002,94.1,%,>=95.0 percent,TL-007,BF-002,below trench backfill minimum
+MT-003,MS-73,PV-1,0+070,pavement_subbase_compaction,FD-73-003,97.0,%,>=98.0 percent,TL-008,PV-001,below pavement subbase minimum
+MT-004,MS-73,BASIN-1,0+220,basin_subgrade_compaction,,96.0,%,>=95.0 percent,TL-009,BAS-004,test_report_id missing
+MT-005,MS-73,PV-2,0+155,asphalt_density,FD-73-005,92.0,%,>=92.0 percent,TL-010,PV-002,passes asphalt density minimum
+MT-006,MS-73,P-003,0+150,pipe_bedding_gradation,,0,text,certificate required,TL-011,INST-003,gradation certificate not recorded
+MT-002-DUP,MS-73,P-002,0+094,trench_backfill_compaction,FD-73-002,94.1,%,>=95.0 percent,TL-007,MT-002,duplicate lab export
